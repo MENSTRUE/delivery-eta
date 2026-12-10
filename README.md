@@ -7,6 +7,18 @@ Sistem estimasi waktu tempuh perjalanan perkotaan (*point-to-point urban transit
 
 ---
 
+## Pratinjau Aplikasi (*Application Screenshots*)
+
+![DeliveryETA Screenshot 1](assets/screenshots/Screenshot%202026-12-11%20050422.png)
+*Tangkapan layar 1 (ssets/screenshots/Screenshot 2026-12-11 050422.png).*
+
+![DeliveryETA Screenshot 2](assets/screenshots/Screenshot%202026-12-11%20050436.png)
+*Tangkapan layar 2 (ssets/screenshots/Screenshot 2026-12-11 050436.png).*
+
+![DeliveryETA Screenshot 3](assets/screenshots/Screenshot%202026-12-11%20050445.png)
+*Tangkapan layar 3 (ssets/screenshots/Screenshot 2026-12-11 050445.png).*
+---
+
 ## 1. Identitas Proyek
 
 | Atribut | Nilai Terverifikasi |
