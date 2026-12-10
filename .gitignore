@@ -1,11 +1,23 @@
-﻿# Python & Jupyter cache
+﻿# Python & Jupyter
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
+.mypy_cache/
 .ipynb_checkpoints/
 .venv/
 venv/
 env/
+
+# Node / Frontend build & deps
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Environment secrets
+.env
+.env.local
 
 # OS & Editor temporary files
 .DS_Store
@@ -13,4 +25,4 @@ Thumbs.db
 *.tmp
 *.bak
 
-# NOTE: Folder models/ (.joblib, .cbm, .pt, .onnx, dll.) TIDAK di-ignore.
+# POLICY: Folder models/ (.joblib, .cbm, .pt, .onnx, .safetensors) TIDAK PERNAH di-ignore.
