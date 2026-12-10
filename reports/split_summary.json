@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "train": 899954,
+    "val": 149913,
+    "test": 300000
+  },
+  "months": {
+    "train": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06"
+    ],
+    "val": [
+      "2026-07"
+    ],
+    "test": [
+      "2026-08",
+      "2026-09"
+    ]
+  },
+  "manifest_sha256": "b7aea66a23c8570e21cd937cf6afca4faf3285036cd9b7d1771425963abaa48e",
+  "sampling": "up to 150000 eligible unique signatures/month; no population weighting"
+}

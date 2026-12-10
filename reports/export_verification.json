@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "rows": 256,
+  "max_abs_diff": 0.0,
+  "format": "native CatBoost and/or joblib",
+  "scope": "reload smoke parity only"
+}

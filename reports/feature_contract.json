@@ -1,0 +1,33 @@
+{
+  "raw_inputs": {
+    "pickup": "NYC local naive timestamp",
+    "pu": "integer zone 1\u2013263",
+    "du": "intended destination zone 1\u2013263"
+  },
+  "features": [
+    "pu",
+    "du",
+    "route",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "weekend",
+    "month_sin",
+    "month_cos"
+  ],
+  "categorical": [
+    "pu",
+    "du",
+    "route"
+  ],
+  "target": "minutes",
+  "forbidden": [
+    "trip_distance",
+    "fare_amount",
+    "total_amount",
+    "payment_type",
+    "tpep_dropoff_datetime"
+  ],
+  "destination_assumption": "observed destination used as proxy for intended destination"
+}

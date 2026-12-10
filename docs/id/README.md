@@ -1,8 +1,7 @@
-﻿# DeliveryETA - Catatan Penelitian (ID)
+# Catatan penelitian
 
-- **Champion:** `lightgbm` (dipilih berdasarkan MAE validasi terendah)
-- **MAE Validasi:** `3.8573 menit` | **R2 Validasi:** `0.7702`
-- **MAE Test Temporal (`n = 300.000`):** `4.0518 menit` | **RMSE Test:** `6.3188 menit` | **R2 Test:** `0.7586` | **Dalam 5 menit:** `74.31%`
-- **Sumber Asli:** https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
-- **Snapshot Kaggle:** https://www.kaggle.com/datasets/wafabila/day-53-dataset
-- **Batas Klaim:** Proksi waktu tempuh taksi kuning NYC; belum divalidasi pada rute pengiriman paket multi-henti.
+Champion: lightgbm. MAE validasi: 3.8573 menit. MAE test temporal: 4.0518 menit. RMSE test: 6.3188 menit. Baris test: 300,000.
+
+Sumber: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+
+Hanya taksi kuning 2026; metadata 2024 dan taksi hijau diaudit tanpa digabung. Sampling bulanan deterministik terbatas, deduplikasi signature empat kolom, split kronologis dan embargo kematangan label. Target perjalanan 1–180 menit dengan zona diketahui. Tujuan aktual merupakan proksi tujuan yang direncanakan; tanpa lalu lintas atau jarak rute. Hasil tidak membuktikan performa pengiriman paket atau generalisasi eksternal. File input mentah tidak didistribusikan. Identitas snapshot dan hak penggunaan sumber perlu verifikasi independen.

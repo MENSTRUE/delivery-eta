@@ -1,0 +1,8 @@
+{
+  "method": "day-cluster bootstrap",
+  "mae_ci95": [
+    3.8973314296777075,
+    4.22619716913831
+  ],
+  "days": 61
+}

@@ -1,0 +1,17 @@
+{
+  "name": "lightgbm",
+  "kind": "lightgbm",
+  "selection": "lowest validation MAE",
+  "validation": {
+    "name": "lightgbm",
+    "kind": "lightgbm",
+    "seconds": 60.14351906599995,
+    "mae": 3.8572981783722295,
+    "rmse": 5.779782361560319,
+    "median_ae": 2.7456555439439736,
+    "r2": 0.77022182112591,
+    "p90_ae": 8.168251604109155,
+    "within_5min": 0.7496948229973385,
+    "bias_minutes": 0.14349498971356173
+  }
+}
