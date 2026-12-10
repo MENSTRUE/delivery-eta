@@ -1,3 +1,3 @@
-﻿# Scripts - DeliveryETA
+# Scripts - DeliveryETA
 
-Reserved for reproducible utility scripts (e.g., artifact verification, batch CLI inference, and Phase 2/3 local runners). Currently contains no active scripts beyond Phase 0 setup.
+- `run_dev.ps1`: Launches the FastAPI backend (`:8000`) and Vite React frontend (`:5173`) concurrently in separate PowerShell terminals.

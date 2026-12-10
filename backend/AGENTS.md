@@ -1,6 +1,6 @@
-﻿# backend/AGENTS.md - DeliveryETA Inference API
+# backend/AGENTS.md - DeliveryETA Inference API
 
-- **Status:** Planned (Phase 2 - not yet implemented).
-- **Inference Source of Truth:** Must load `models/champion.joblib` and `models/features.py` via `models/predictor.py` (never duplicate feature logic).
-- **Validation Rules:** Enforce Pydantic schemas checking `pu` and `du` in `[1, 263]` and valid naive NYC local departure timestamp.
-- **Testing Gate:** Any endpoint added to `backend/app/api/routes/` must include unit and integration tests under `backend/tests/` verifying HTTP 200 valid predictions, HTTP 422 invalid zone/timestamp rejection, and exact parity with `DeliveryETA.predict()`.
+- **Status:** Implemented (Phase 2).
+- **Source of Truth:** `app/inference/model_loader.py` delegates strictly to `models/predictor.py` (`DeliveryETA`) and `models/features.py`. Never re-implement feature engineering inside routes.
+- **Validation Gate:** All request schemas enforce `ConfigDict(extra="forbid")` to reject post-trip columns (`trip_distance`, `fare_amount`, `total_amount`, `payment_type`, `tpep_dropoff_datetime`) and validate `1 <= pu, du <= 263` plus naive NYC local timestamps.
+- **Testing Gate:** Run `pytest -v` in `backend/` after every schema, service, or route change.
